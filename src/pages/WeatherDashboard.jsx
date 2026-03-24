@@ -177,7 +177,7 @@ const WeatherDashboard = () => {
 
       {/* Footer */}
       <footer style={{ maxWidth: 1200, margin: '0 auto', padding: 24, borderTop: '1px solid #e2e8f0', textAlign: 'center' }}>
-        <p style={{ fontSize: 12, color: '#94a3b8' }}>Powered by OpenWeatherMap · React + Tailwind CSS + Recharts</p>
+        <p style={{ fontSize: 12, color: '#94a3b8' }}>Powered by OpenWeatherMap . create by satya </p>
       </footer>
     </div>
   );
